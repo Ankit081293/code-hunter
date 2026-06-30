@@ -1,0 +1,30 @@
+[
+    {
+        "id":1,
+        "key":"javascript-blog",
+        "title":"Javascript Blog",
+        "content":"JavaScript (JS) is a computer programming language used to make websites and applications dynamic and interactive. It’s unique because it can run directly in your browser, not just on a server. Along with hypertext markup language (HTML) and cascading style sheets (CSS), JavaScript is one of the most commonly used programming languages of the internet.",
+        "author":"Chris Brown"
+    },
+    {
+        "id":2,
+        "key":"react-blog",
+        "title":"React Blog",
+        "content":"React is a computer programming language used to make websites and applications dynamic and interactive. It’s unique because it can run directly in your browser, not just on a server. Along with hypertext markup language (HTML) and cascading style sheets (CSS), JavaScript is one of the most commonly used programming languages of the internet.",
+        "author":"Van Heusen"
+    },
+    {
+        "id":3,
+        "key":"next-js-blog",
+        "title":"Next Js Blog",
+        "content":"Next JS is a computer programming language used to make websites and applications dynamic and interactive. It’s unique because it can run directly in your browser, not just on a server. Along with hypertext markup language (HTML) and cascading style sheets (CSS), JavaScript is one of the most commonly used programming languages of the internet.",
+        "author":"Polo Sports"
+    },
+    {
+        "id":4,
+        "key":"node-blog",
+        "title":"Node Blog",
+        "content":"Node JS is a computer programming language used to make websites and applications dynamic and interactive. It’s unique because it can run directly in your browser, not just on a server. Along with hypertext markup language (HTML) and cascading style sheets (CSS), JavaScript is one of the most commonly used programming languages of the internet.",
+        "author":"Rakesh Mehta"        
+    }
+]

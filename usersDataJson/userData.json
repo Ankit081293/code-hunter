@@ -1,0 +1,56 @@
+[
+    {
+        "id":1,
+        "name":"Dwayne Bravo",
+        "country":"West-Indies",
+        "about":"Dwayne Bravo is an West-Indies All rounder, He can bat and bowled"
+    },
+    {
+        "id":2,
+        "name":"Virat Kohli",
+        "country":"India",
+        "about":"Virat Kohli is an Indian batter, He can bat and have many records in his names and also has most ODI centuries record in his name"
+    },
+    {
+        "id":3,
+        "name":"Rohit Sharma",
+        "country":"India",
+        "about":"Rohit Sharma is an Indian batter, He can bat aggresively and also hold the record with most double hundred in his name"
+    },
+    {
+        "id":4,
+        "name":"AB De'villiers",
+        "country":"South Africa",
+        "about":"AB De'villiers is an South African batter, He can bat and he is known as 360 degree player as he can able to score within any corners of the ground"   
+    },
+    {
+        "id":5,
+        "name":"Virendra Sehwag",
+        "country":"India",
+        "about":"Virendra Sehwag is an Indian batter, He can bat in such a manner that he can destroy any bowling attack with his aggressive batting style"
+    },
+    {
+        "id":6,
+        "name":"Fidel Edwards",
+        "country":"West-Indies",
+        "about":"Fidel Edwards is an West Indies bowler, He can bowl in such a manner that he can destroy any batting attack with his aggressive bowling style"
+    },
+    {
+        "id":7,
+        "name":"Adam Gilchrist",
+        "country":"Australia",
+        "about":"Adam Gilchrist is an Australian wicketkeeper batter, He can bat agressively and also one of the best wicketkeeper in the world"
+    },
+    {
+        "id":8,
+        "name":"Martin Guptill",
+        "country":"New Zealand",
+        "about":"Martin Guptill is an New Zealand batter, He can bat agressively and also one of the best fielder in the world"
+    },
+    {
+        "id":9,
+        "name":"Shoaib Akhtar",
+        "country":"Pakistan",
+        "about":"Shoaib Akhtar is an Pakistani bowler, He can bowl at a very high speed and also known as Rawalpindi Express"
+    }
+]
