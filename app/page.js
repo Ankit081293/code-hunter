@@ -5,6 +5,7 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import ImageSlider from "./components/ImageSlider";
 import TextTeaser from "./components/TextTeaser";
+import FeatureHighlight from "./components/FeatureHighlight";
 
 export default function Home() {
   const [jsondata, setJsonData] = useState([]);
